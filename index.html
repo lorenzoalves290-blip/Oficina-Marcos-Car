@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oficina Marcos Car | Mecânica no Jangurussu, Fortaleza</title>
+  <meta name="description" content="Oficina mecânica no Jangurussu, Fortaleza. Freios, suspensão, troca de óleo, motor e diagnóstico computadorizado.">
+  <meta name="theme-color" content="#09090c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Oficina Marcos Car",
+    "telephone": "+55-85-98868-5634",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Gov. Leonel Brizola, 339 - Jangurussu",
+      "addressLocality": "Fortaleza",
+      "addressRegion": "CE",
+      "postalCode": "60866-190",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+  <style>
+    :root{--red:#e11d2e;--red2:#f4283a;--dark:#09090c;--panel:#15171f;--line:#292b35;--text:#f8f9fb;--muted:#abb1bf}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font:400 16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--text);background:var(--dark);overflow-x:hidden}
+    a{text-decoration:none;color:inherit}
+    h1,h2,h3{font-family:Outfit,sans-serif;line-height:1.08;letter-spacing:-.02em}
+    h1{font-size:clamp(42px,7vw,72px)}h2{font-size:clamp(32px,5vw,48px)}h3{font-size:18px}
+    .wrap{width:min(1160px,calc(100% - 40px));margin-inline:auto}
+    .red{color:var(--red)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;padding:13px 20px;font-weight:700;transition:.2s}
+    .btn-red{background:var(--red);color:white;box-shadow:0 12px 28px rgba(225,29,46,.28)}
+    .btn-red:hover{background:var(--red2);transform:translateY(-2px)}
+    .btn-outline{border:1px solid #3a3d48;background:rgba(255,255,255,.04)}
+    header{position:fixed;z-index:20;top:0;width:100%;height:74px;background:rgba(9,9,12,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+    nav{height:74px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font:800 21px Outfit;font-style:italic}.logo b{color:var(--red)}
+    .links{display:flex;align-items:center;gap:26px;list-style:none;font-size:14px;color:var(--muted)}
+    .links a:hover{color:white}
+    .menu{display:none;border:0;background:none;color:white;font-size:26px}
+    .hero{min-height:720px;padding:150px 0 100px;display:flex;align-items:center;background:radial-gradient(circle at 78% 45%,rgba(225,29,46,.24),transparent 32%),var(--dark);border-bottom:1px solid var(--line)}
+    .hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}
+    .badge{display:inline-flex;gap:8px;align-items:center;border:1px solid #343641;border-radius:99px;padding:7px 12px;margin-bottom:20px;color:#e6e8ed;font-size:13px}
+    .badge i{width:8px;height:8px;border-radius:50%;background:var(--red)}
+    .hero p{max-width:580px;margin:20px 0 28px;color:var(--muted);font-size:17px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .car{border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#1a1c25,#0a0b0f);padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+    section{padding:86px 0}
+    .light{background:white;color:#101217}.lead{color:#656c79;margin-top:12px}
+    .booking{position:relative;z-index:3;margin:-58px auto 72px;display:grid;grid-template-columns:1.2fr 1fr .8fr 1fr auto;gap:12px;padding:18px;background:white;border:1px solid #e4e7ec;border-radius:16px;box-shadow:0 24px 60px rgba(9,9,12,.16)}
+    .booking label{display:block;color:#656c79;font-size:12px;font-weight:700;text-transform:uppercase;margin-bottom:5px}
+    .booking input,.booking select{width:100%;height:44px;border:1px solid #dde1e8;border-radius:8px;padding:0 10px;font:600 14px "Plus Jakarta Sans";color:#101217;background:#f7f8fa}
+    .booking button{height:44px;border:0;cursor:pointer}
+    .services-head{display:flex;justify-content:space-between;align-items:end;gap:20px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .card{border:1px solid #e4e7ec;border-radius:15px;padding:16px;background:#fff;color:#101217;transition:.2s}
+    .card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(16,18,23,.08)}
+    .icon{height:150px;border-radius:10px;display:grid;place-items:center;background:#f0f2f5;font-size:54px}
+    .card h3{margin:16px 0 7px}.card p{color:#656c79;font-size:14px}
+    .card a{display:inline-block;margin-top:14px;color:var(--red);font-weight:700;font-size:14px}
+    .trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .trust-boxes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+    .trust-box{background:white;border:1px solid #e4e7ec;border-radius:13px;padding:18px;color:#101217}
+    .trust-box p{color:#656c79;font-size:14px;margin-top:5px}
+    .visual{min-height:430px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#171922,#09090c);display:grid;place-items:center;padding:30px;text-align:center}
+    .visual strong{display:block;font:800 64px Outfit;color:var(--red)}.visual span{color:var(--muted)}
+    .reviews{background:white;color:#101217}
+    .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .review{border:1px solid #e4e7ec;border-radius:14px;padding:24px;background:#f7f8fa}
+    .stars{color:#f59e0b;letter-spacing:2px}.review blockquote{margin:12px 0 18px;font-weight:600}.review small{color:#656c79}
+    .cta{margin-bottom:70px;padding:42px;border:1px solid var(--line);border-radius:20px;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(125deg,#171922,#09090c 70%,#26090e)}
+    .cta p{color:var(--muted);margin:10px 0 20px}
+    .location{display:grid;grid-template-columns:1fr 1.25fr;gap:24px}
+    .location-box,.map{border:1px solid #e4e7ec;border-radius:16px;padding:24px;background:white;color:#101217}
+    address{font-style:normal;font-weight:700;margin:12px 0}.location-box p{color:#656c79}
+    .map{overflow:hidden;padding:0}.map iframe{border:0;width:100%;height:320px}
+    footer{padding:44px 0 100px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+    .footer-grid{display:grid;grid-template-columns:2fr 1fr}.footer-grid strong{display:block;color:white;margin-bottom:8px}
+    .fab{position:fixed;z-index:30;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#05351a;font-size:25px;box-shadow:0 14px 30px rgba(0,0,0,.45)}
+    @media(max-width:900px){.links{display:none}.links.open{display:flex;position:absolute;top:74px;left:0;width:100%;padding:18px 20px;flex-direction:column;align-items:flex-start;background:var(--dark)}.menu{display:block}.hero-grid,.trust-grid,.location{grid-template-columns:1fr}.hero{padding-top:120px}.grid,.review-grid{grid-template-columns:1fr 1fr}.booking{grid-template-columns:1fr 1fr}.booking button{grid-column:1/-1}}
+    @media(max-width:620px){.wrap{width:min(100% - 28px,1160px)}header nav>.btn{display:none}.hero{min-height:auto;padding:120px 0 110px}.grid,.review-grid,.trust-boxes{grid-template-columns:1fr}.booking{grid-template-columns:1fr}.booking button{grid-column:auto}.services-head,.cta{align-items:flex-start;flex-direction:column}.cta{padding:28px}.car{padding:12px}.footer-grid{grid-template-columns:1fr;gap:24px}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="logo" href="#inicio">Marcos<b>Car</b></a>
+      <ul class="links" id="menu">
+        <li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li>
+        <li><a href="#sobre">Sobre</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#localizacao">Contato</a></li>
+      </ul>
+      <a class="btn btn-red" href="https://wa.me/5585988685634?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank">Agendar agora</a>
+      <button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="badge"><i></i>Nota 5.0 no Google • Jangurussu</span>
+          <h1>Cuidando do Seu Carro com <span class="red">Precisão</span></h1>
+          <p>Revisão preventiva, troca de óleo, freios, suspensão e diagnóstico computadorizado na Av. Gov. Leonel Brizola.</p>
+          <div class="hero-actions">
+            <a class="btn btn-red" href="https://wa.me/5585988685634?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank">Agendar no WhatsApp →</a>
+            <a class="btn btn-outline" href="#servicos">Ver serviços</a>
+          </div>
+        </div>
+        <div class="car" aria-label="Ilustração de carro esportivo">
+          <svg viewBox="0 0 600 410" role="img">
+            <defs><linearGradient id="body" x2="1" y2="1"><stop stop-color="#30343f"/><stop offset="1" stop-color="#0b0c10"/></linearGradient></defs>
+            <ellipse cx="300" cy="325" rx="240" ry="32" fill="#e11d2e" opacity=".18"/>
+            <path d="M55 245q8-42 58-52l76-58q22-17 66-17h118q44 0 72 28l46 44q58 8 66 44v24H68q-19 0-13-13Z" fill="url(#body)" stroke="#414552" stroke-width="2"/>
+            <path d="M168 188l50-44q12-10 32-10h42v54Zm144-54h56q22 0 38 16l34 38H312Z" fill="#090a0d" stroke="#343846"/>
+            <circle cx="158" cy="272" r="46" fill="#08090c" stroke="#737b89" stroke-width="8"/>
+            <circle cx="436" cy="272" r="46" fill="#08090c" stroke="#737b89" stroke-width="8"/>
+            <circle cx="158" cy="272" r="25" fill="none" stroke="#bbc1cb" stroke-width="3"/>
+            <circle cx="436" cy="272" r="25" fill="none" stroke="#bbc1cb" stroke-width="3"/>
+            <path d="M493 215l38 8-7 15-33-6Z" fill="#fff"/><path d="M63 214l30 4-3 12-27-3Z" fill="#e11d2e"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="light" id="servicos">
+      <div class="wrap">
+        <form class="booking" id="booking">
+          <div><label for="service">Serviço</label><select id="service"><option>Revisão preventiva</option><option>Troca de óleo</option><option>Freios</option><option>Suspensão</option><option>Motor e injeção</option><option>Diagnóstico geral</option></select></div>
+          <div><label for="car">Carro e ano</label><input id="car" placeholder="Ex.: Onix 2019" required></div>
+          <div><label for="period">Período</label><select id="period"><option>Manhã</option><option>Tarde</option></select></div>
+          <div><label for="name">Seu nome</label><input id="name" placeholder="Seu nome" required></div>
+          <button class="btn btn-red" type="submit">Agendar no Zap</button>
+        </form>
+        <div class="services-head">
+          <div><h2>Serviços em <span class="red">Destaque</span></h2><p class="lead">Escolha o serviço e fale diretamente pelo WhatsApp.</p></div>
+          <a class="btn btn-outline" style="color:#101217" href="https://wa.me/5585988685634" target="_blank">Falar com o mecânico →</a>
+        </div>
+        <div class="grid">
+          <article class="card"><div class="icon">🛠️</div><h3>Revisão preventiva</h3><p>Inspeção completa dos sistemas de segurança para evitar imprevistos.</p><a class="service-link" data-service="Revisão preventiva" href="#">Orçamento no Zap</a></article>
+          <article class="card"><div class="icon">🛢️</div><h3>Troca de óleo e filtros</h3><p>Lubrificante e filtros na especificação exata do seu veículo.</p><a class="service-link" data-service="Troca de óleo" href="#">Orçamento no Zap</a></article>
+          <article class="card"><div class="icon">⏹️</div><h3>Freios</h3><p>Pastilhas, discos e fluido. Chiado ou pedal baixo pedem revisão.</p><a class="service-link" data-service="Freios" href="#">Orçamento no Zap</a></article>
+          <article class="card"><div class="icon">🔧</div><h3>Suspensão e direção</h3><p>Solução para batidas, folgas no volante ou alinhamento irregular.</p><a class="service-link" data-service="Suspensão" href="#">Orçamento no Zap</a></article>
+          <article class="card"><div class="icon">⚙️</div><h3>Motor e injeção</h3><p>Falhas ao acelerar, perda de potência e consumo elevado.</p><a class="service-link" data-service="Motor e injeção" href="#">Orçamento no Zap</a></article>
+          <article class="card"><div class="icon">💻</div><h3>Diagnóstico geral</h3><p>Scanner computadorizado para identificar falhas antes da troca de peças.</p><a class="service-link" data-service="Diagnóstico geral" href="#">Orçamento no Zap</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="light" id="sobre">
+      <div class="wrap trust-grid">
+        <div><h2>Sua Oficina de <span class="red">Confiança</span></h2><p class="lead">Explicamos cada detalhe antes de executar o serviço, com preço justo e transparência no Jangurussu.</p>
+          <div class="trust-boxes">
+            <div class="trust-box"><h3>Honestidade comprovada</h3><p>Avaliada 5.0 no Google.</p></div>
+            <div class="trust-box"><h3>Equipe especializada</h3><p>Atendimento técnico qualificado.</p></div>
+            <div class="trust-box"><h3>Pagamento facilitado</h3><p>Crédito, débito e aproximação.</p></div>
+            <div class="trust-box"><h3>Estrutura acessível</h3><p>Entrada e banheiros disponíveis.</p></div>
+          </div>
+        </div>
+        <div class="visual"><div><strong>5.0</strong><span>Avaliação no Google</span><br><br><span>Atendimento com hora marcada</span></div></div>
+      </div>
+    </section>
+
+    <section class="reviews" id="avaliacoes">
+      <div class="wrap">
+        <h2>O que nossos <span class="red">clientes dizem</span></h2>
+        <div class="review-grid">
+          <article class="review"><div class="stars">★★★★★</div><blockquote>“Excelente oficina. Marcos é honesto com os clientes. Serviço ótimo e barato.”</blockquote><small>Cliente verificado no Google</small></article>
+          <article class="review"><div class="stars">★★★★★</div><blockquote>“Excelentes profissionais, super indico. Muito eficiente.”</blockquote><small>Cliente verificado no Google</small></article>
+          <article class="review"><div class="stars">★★★★★</div><blockquote>“Conheci o Alex e o cara é bom demais.”</blockquote><small>Cliente verificado no Google</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="light" id="localizacao">
+      <div class="wrap">
+        <div class="cta"><div><h2>Pronto para cuidar do seu <span class="red">carro hoje?</span></h2><p>Reserve seu horário pelo WhatsApp e evite surpresas na estrada.</p></div><a class="btn btn-red" href="https://wa.me/5585988685634?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank">Chamar no WhatsApp →</a></div>
+        <div class="location">
+          <div class="location-box"><h3>Onde estamos</h3><address>Av. Gov. Leonel Brizola, 339 — Jangurussu, Fortaleza - CE<br>CEP 60866-190</address><p><strong>WhatsApp:</strong> (85) 98868-5634</p><p style="margin-top:12px"><strong>Pagamentos:</strong> Crédito, débito e aproximação (NFC)</p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&destination=-3.8318506,-38.520287" target="_blank">Abrir rota no Maps</a><a class="btn" style="border:1px solid #d7dae1;color:#101217" href="tel:+5585988685634">Ligar agora</a></div></div>
+          <div class="map"><iframe title="Mapa da Oficina Marcos Car" loading="lazy" src="https://www.google.com/maps?q=Oficina+Marcos+Car,+Av.+Gov.+Leonel+Brizola,+339,+Jangurussu,+Fortaleza&ll=-3.8318506,-38.520287&z=17&output=embed"></iframe></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-grid"><div><strong style="font:800 21px Outfit">Marcos<span class="red">Car</span></strong>Oficina mecânica no Jangurussu, Fortaleza - CE.</div><div><strong>Contato</strong>(85) 98868-5634</div></div></footer>
+  <a class="fab" href="https://wa.me/5585988685634?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" aria-label="Falar no WhatsApp">▰</a>
+  <script>
+    const menu=document.querySelector('.menu'),links=document.querySelector('#menu');
+    menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',open)});
+    document.querySelectorAll('.service-link').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const msg=`Olá! Quero um orçamento de ${a.dataset.service}.`;location.href=`https://wa.me/5585988685634?text=${encodeURIComponent(msg)}`}));
+    document.querySelector('#booking').addEventListener('submit',e=>{e.preventDefault();const car=document.querySelector('#car').value.trim(),name=document.querySelector('#name').value.trim();if(!car||!name){alert('Preencha o carro e o seu nome.');return}const msg=`Olá! Quero agendar um horário na Marcos Car.\nNome: ${name}\nCarro: ${car}\nServiço: ${document.querySelector('#service').value}\nPeríodo: ${document.querySelector('#period').value}`;window.open(`https://wa.me/5585988685634?text=${encodeURIComponent(msg)}`,'_blank','noopener')});
+  </script>
+</body>
+</html>
