@@ -6,6 +6,11 @@
   <title>Oficina Marcos Car | Mecânica no Jangurussu, Fortaleza</title>
   <meta name="description" content="Oficina mecânica no Jangurussu, Fortaleza. Freios, suspensão, troca de óleo, motor e diagnóstico computadorizado.">
   <meta name="theme-color" content="#09090c">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Oficina Marcos Car | Jangurussu, Fortaleza">
+  <meta property="og:description" content="Cuidando do seu carro com precisão. Atendimento com hora marcada.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23E11D2E'/%3E%3Cpath d='M7 22V10l9 8 9-8v12' fill='none' stroke='%23FFFFFF' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -24,6 +29,15 @@
       "addressCountry": "BR"
     }
   }
+  </script>
+  <script>
+    (function(){
+      var root=document.documentElement;
+      var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var seen=false;
+      try{seen=sessionStorage.getItem('mc-intro-7s')==='1'}catch(e){}
+      if(!seen&&!reduced&&!location.hash)root.classList.add('intro-on');
+    })();
   </script>
   <style>
     :root{--red:#e11d2e;--red2:#f4283a;--dark:#09090c;--panel:#15171f;--line:#292b35;--text:#f8f9fb;--muted:#abb1bf}
@@ -84,11 +98,58 @@
     footer{padding:44px 0 100px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
     .footer-grid{display:grid;grid-template-columns:2fr 1fr}.footer-grid strong{display:block;color:white;margin-bottom:8px}
     .fab{position:fixed;z-index:30;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#05351a;font-size:25px;box-shadow:0 14px 30px rgba(0,0,0,.45)}
+    #intro{display:none}
+    .intro-on #intro{display:block;position:fixed;inset:0;z-index:100;overflow:hidden;background:#07080b}
+    .intro-on.run body{overflow:hidden}
+    .intro-scene{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,#303541,#090a0d 68%)}
+    .intro-shop{position:absolute;inset:8% 12% 13%;background:linear-gradient(180deg,#171a22 0 68%,#252a35 68%);display:grid;place-items:center;overflow:hidden;box-shadow:inset 0 0 100px #000}
+    .intro-shop::before,.intro-shop::after{content:"";position:absolute;top:0;bottom:0;width:10%;background:linear-gradient(90deg,#4c4945,#817b73 48%,#393633)}
+    .intro-shop::before{left:0}.intro-shop::after{right:0}
+    .intro-sign{position:absolute;top:8%;z-index:2;padding:10px 24px;border:1px solid #444954;border-bottom:3px solid var(--red);background:#101116;font:800 clamp(16px,3vw,30px) Outfit;font-style:italic}
+    .intro-sign b{color:var(--red)}
+    .intro-car{position:absolute;left:20%;top:27%;width:60%;height:62%;z-index:1}
+    .intro-lamp{position:absolute;z-index:1;top:5%;left:28%;width:44%;height:8px;border-radius:10px;background:#fff2cf;box-shadow:0 10px 65px 24px rgba(255,244,215,.3);opacity:0}
+    .intro-on.run .intro-lamp{animation:lightBay .5s steps(1) 2.7s forwards}
+    .intro-gate{position:absolute;z-index:3;inset:0 10%;background:repeating-linear-gradient(180deg,#969da7 0 3px,#59606a 5px,#323740 8px,#7b828c 11px,#a0a6af 14px,#424750 18px);box-shadow:inset 0 0 32px #15171c}
+    .intro-gate::before{content:"";position:absolute;inset:0 0 auto;height:22px;background:linear-gradient(#777e88,#343941);box-shadow:0 8px 18px #000}
+    .intro-gate::after{content:"";position:absolute;inset:auto 0 0;height:20px;background:linear-gradient(#858c96,#373b42);border-top:2px solid #aeb4bd}
+    .intro-on.run .intro-gate{animation:gateUp 3.45s cubic-bezier(.52,.02,.24,1) .9s forwards}
+    .intro-on.run .intro-shop{animation:approach 2.1s cubic-bezier(.62,0,.75,.55) 4.45s forwards}
+    .intro-on.run .intro-scene{animation:pushIn 3.4s cubic-bezier(.48,0,.55,1) 3.1s forwards}
+    @keyframes lightBay{to{opacity:1}}
+    @keyframes gateUp{to{transform:translateY(-103%)}}
+    @keyframes pushIn{to{transform:scale(1.45)}}
+    @keyframes approach{to{transform:scale(1.5);opacity:0}}
+    #intro.leave{opacity:0;transition:opacity .45s;pointer-events:none}
+    #skip-intro{position:absolute;z-index:5;right:18px;bottom:18px;border:1px solid #59606a;border-radius:99px;background:#101116;color:white;padding:10px 20px;font:600 14px "Plus Jakarta Sans";cursor:pointer}
+    #skip-intro:hover{border-color:var(--red);color:var(--red)}
+    .intro-on main,.intro-on header,.intro-on footer,.intro-on .fab{pointer-events:none}
+    @media(prefers-reduced-motion:reduce){.intro-on #intro{display:none!important}}
     @media(max-width:900px){.links{display:none}.links.open{display:flex;position:absolute;top:74px;left:0;width:100%;padding:18px 20px;flex-direction:column;align-items:flex-start;background:var(--dark)}.menu{display:block}.hero-grid,.trust-grid,.location{grid-template-columns:1fr}.hero{padding-top:120px}.grid,.review-grid{grid-template-columns:1fr 1fr}.booking{grid-template-columns:1fr 1fr}.booking button{grid-column:1/-1}}
     @media(max-width:620px){.wrap{width:min(100% - 28px,1160px)}header nav>.btn{display:none}.hero{min-height:auto;padding:120px 0 110px}.grid,.review-grid,.trust-boxes{grid-template-columns:1fr}.booking{grid-template-columns:1fr}.booking button{grid-column:auto}.services-head,.cta{align-items:flex-start;flex-direction:column}.cta{padding:28px}.car{padding:12px}.footer-grid{grid-template-columns:1fr;gap:24px}}
   </style>
 </head>
 <body>
+  <div id="intro" role="dialog" aria-modal="true" aria-label="Abertura da Oficina Marcos Car">
+    <div class="intro-scene" aria-hidden="true">
+      <div class="intro-shop">
+        <div class="intro-lamp"></div>
+        <div class="intro-sign">OFICINA MARCOS <b>CAR</b></div>
+        <svg class="intro-car" viewBox="0 0 600 360" aria-hidden="true">
+          <defs><linearGradient id="introPaint" x2="1" y2="1"><stop stop-color="#a8b5c8"/><stop offset=".5" stop-color="#687589"/><stop offset="1" stop-color="#343c4b"/></linearGradient></defs>
+          <ellipse cx="300" cy="300" rx="230" ry="25" fill="#000" opacity=".65"/>
+          <path d="M75 238q10-53 72-61l65-58q24-20 62-20h122q39 0 68 27l52 52q60 9 72 53v38H75Z" fill="url(#introPaint)" stroke="#d3dbe6" stroke-width="3"/>
+          <path d="m225 171 38-42q12-12 34-12h43v53Zm128-53h42q25 0 42 21l27 32H353Z" fill="#101620" stroke="#718096" stroke-width="2"/>
+          <path d="m79 223 97-12-10 23-83 8Zm442 0-97-12 10 23 83 8Z" fill="#e8f5ff"/>
+          <path d="M240 245h120l-16 35H256Z" fill="#151922" stroke="#687589" stroke-width="2"/>
+          <circle cx="170" cy="276" r="44" fill="#08090c" stroke="#8b95a4" stroke-width="9"/><circle cx="430" cy="276" r="44" fill="#08090c" stroke="#8b95a4" stroke-width="9"/>
+          <circle cx="170" cy="276" r="20" fill="#343c49" stroke="#cbd5e1" stroke-width="3"/><circle cx="430" cy="276" r="20" fill="#343c49" stroke="#cbd5e1" stroke-width="3"/>
+        </svg>
+      </div>
+    </div>
+    <div class="intro-gate" aria-hidden="true"></div>
+    <button id="skip-intro" type="button">Pular abertura</button>
+  </div>
   <header>
     <nav class="wrap">
       <a class="logo" href="#inicio">Marcos<b>Car</b></a>
@@ -113,8 +174,8 @@
           </div>
         </div>
         <div class="car" aria-label="Ilustração de carro esportivo">
-          <svg viewBox="0 0 600 410" role="img">
-            <defs><linearGradient id="body" x2="1" y2="1"><stop stop-color="#30343f"/><stop offset="1" stop-color="#0b0c10"/></linearGradient></defs>
+          <svg viewBox="0 0 600 410" role="img" aria-label="Sedan cinza azulado na oficina">
+            <defs><linearGradient id="body" x2="1" y2="1"><stop stop-color="#a8b5c8"/><stop offset=".52" stop-color="#5e6a7d"/><stop offset="1" stop-color="#272d38"/></linearGradient></defs>
             <ellipse cx="300" cy="325" rx="240" ry="32" fill="#e11d2e" opacity=".18"/>
             <path d="M55 245q8-42 58-52l76-58q22-17 66-17h118q44 0 72 28l46 44q58 8 66 44v24H68q-19 0-13-13Z" fill="url(#body)" stroke="#414552" stroke-width="2"/>
             <path d="M168 188l50-44q12-10 32-10h42v54Zm144-54h56q22 0 38 16l34 38H312Z" fill="#090a0d" stroke="#343846"/>
@@ -187,13 +248,39 @@
       </div>
     </section>
   </main>
-  <footer><div class="wrap footer-grid"><div><strong style="font:800 21px Outfit">Marcos<span class="red">Car</span></strong>Oficina mecânica no Jangurussu, Fortaleza - CE.</div><div><strong>Contato</strong>(85) 98868-5634</div></div></footer>
+  <footer><div class="wrap footer-grid"><div><strong style="font:800 21px Outfit">Marcos<span class="red">Car</span></strong>Oficina mecânica no Jangurussu, Fortaleza - CE.</div><div><strong>Contato</strong>(85) 98868-5634<br><button id="replay-intro" type="button" style="margin-top:12px;padding:0;border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer">Rever abertura</button></div></div></footer>
   <a class="fab" href="https://wa.me/5585988685634?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" aria-label="Falar no WhatsApp">▰</a>
   <script>
     const menu=document.querySelector('.menu'),links=document.querySelector('#menu');
     menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',open)});
     document.querySelectorAll('.service-link').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const msg=`Olá! Quero um orçamento de ${a.dataset.service}.`;location.href=`https://wa.me/5585988685634?text=${encodeURIComponent(msg)}`}));
     document.querySelector('#booking').addEventListener('submit',e=>{e.preventDefault();const car=document.querySelector('#car').value.trim(),name=document.querySelector('#name').value.trim();if(!car||!name){alert('Preencha o carro e o seu nome.');return}const msg=`Olá! Quero agendar um horário na Marcos Car.\nNome: ${name}\nCarro: ${car}\nServiço: ${document.querySelector('#service').value}\nPeríodo: ${document.querySelector('#period').value}`;window.open(`https://wa.me/5585988685634?text=${encodeURIComponent(msg)}`,'_blank','noopener')});
+    (function(){
+      const root=document.documentElement,intro=document.querySelector('#intro'),skip=document.querySelector('#skip-intro');
+      const background=[document.querySelector('header'),document.querySelector('main'),document.querySelector('footer'),document.querySelector('.fab')];
+      let timer;
+      function finish(){
+        clearTimeout(timer);
+        intro.classList.add('leave');root.classList.add('ready');
+        try{sessionStorage.setItem('mc-intro-7s','1')}catch(e){}
+        background.forEach(el=>{el.inert=false});
+        timer=setTimeout(()=>{root.classList.remove('intro-on','ready','run');intro.classList.remove('leave')},480);
+      }
+      if(root.classList.contains('intro-on')){
+        background.forEach(el=>{el.inert=true});
+        void intro.offsetWidth;root.classList.add('run');
+        skip.focus({preventScroll:true});
+        timer=setTimeout(finish,6600);
+      }
+      skip.addEventListener('click',finish);
+      document.querySelector('#replay-intro').addEventListener('click',()=>{
+        if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+        try{sessionStorage.removeItem('mc-intro-7s')}catch(e){}
+        root.classList.add('intro-on');intro.classList.remove('leave');background.forEach(el=>{el.inert=true});
+        void intro.offsetWidth;root.classList.add('run');skip.focus({preventScroll:true});timer=setTimeout(finish,6600);
+      });
+      document.addEventListener('keydown',e=>{if(e.key==='Escape'&&root.classList.contains('intro-on'))finish()});
+    })();
   </script>
 </body>
 </html>
